@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "audioscape": {
+      "type": "http",
+      "url": "https://mcp.audioscape.ai",
+      "headersHelper": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/headers-helper.sh\""
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "description": "AudioScape skills kit self-update: install on first session, and never run an audio-* skill stale",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/kit-sync.sh\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Skill",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/kit-sync.sh\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

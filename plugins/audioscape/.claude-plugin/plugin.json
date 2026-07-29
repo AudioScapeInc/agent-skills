@@ -1,0 +1,12 @@
+{
+  "name": "audioscape",
+  "version": "0.2.0",
+  "description": "AudioScape for Claude Code — catalog MCP with device-flow sign-in and self-updating audio skills",
+  "author": {
+    "name": "AudioScape",
+    "url": "https://audioscape.ai"
+  },
+  "homepage": "https://developer.audioscape.ai/docs/mcp",
+  "mcpServers": "./mcp.json",
+  "hooks": "./hooks/hooks.json"
+}

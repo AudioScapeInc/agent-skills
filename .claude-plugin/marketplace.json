@@ -1,0 +1,21 @@
+{
+  "name": "audioscape",
+  "owner": {
+    "name": "AudioScape",
+    "url": "https://audioscape.ai"
+  },
+  "metadata": {
+    "description": "Official AudioScape plugins for Claude Code",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "audioscape",
+      "source": "./plugins/audioscape",
+      "description": "AudioScape catalog MCP with device-flow sign-in and self-updating audio skills",
+      "version": "0.2.0",
+      "category": "audio",
+      "tags": ["audio", "roblox", "music", "sfx", "mcp"]
+    }
+  ]
+}
